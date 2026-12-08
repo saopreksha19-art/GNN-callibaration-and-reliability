@@ -1,0 +1,7 @@
+hyp,metric,cells,pass_cells,needed,passes
+H1,raw,15,0,10,False
+H1,relative,15,15,10,True
+H2,raw,16,16,11,True
+H2,relative,16,16,11,True
+H3,raw,12,9,8,True
+H3,relative,12,10,8,True

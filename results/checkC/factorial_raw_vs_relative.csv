@@ -1,0 +1,9 @@
+metric,term,estimate,ci_low,ci_high
+cw_ece_min_rel,mu,0.16353,0.14957,0.17839
+cw_ece_min_rel,a_rarity,0.08611,0.07108,0.10097
+cw_ece_min_rel,b_homophily,-0.14118,-0.16331,-0.11985
+cw_ece_min_rel,c_interaction,0.05862,0.03672,0.07977
+cw_ece_min,mu,0.02911,0.02757,0.03075
+cw_ece_min,a_rarity,-0.00693,-0.00757,-0.00636
+cw_ece_min,b_homophily,-0.01443,-0.01693,-0.01217
+cw_ece_min,c_interaction,0.00447,0.00364,0.00541
