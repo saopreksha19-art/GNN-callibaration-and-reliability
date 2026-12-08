@@ -1,0 +1,107 @@
+# Experiment configuration (Phase 3 design). Edit ONLY before the configuration is frozen.
+# The synthetic feature separation `s` is NOT set here: the pilot writes it to
+# configs/frozen.yaml, and synthetic experiments refuse to run without that file.
+
+data_root: data
+results_root: results
+
+synthetic:          # Algorithm 1 parameters (s added from frozen.yaml)
+  N: 8000
+  C: 5
+  n_minority: 2
+  d_bar: 4          # was 10; pilot 30 Nov: at 10, GCN hit 1.000 val bAcc at h=0.9 (ceiling)
+  dim: 32
+
+training:           # one fixed recipe for every model and loss (fairness rule 2)
+  hidden: 64
+  lr: 0.01
+  lr_gat: 0.005
+  weight_decay: 5.0e-4
+  max_epochs: 1000
+  patience: 100
+  selection: macro_f1      # pilot check 9 compares with 'nll'
+  threads: 4
+
+regime_b:                  # aligned with GraphENS/TAM code (pilot check 10, 30 Nov)
+  val_size: 500            # natural prior, like PyG's public validation set
+  cal_size: 500
+  test_size: 1000
+  small_threshold: 2500    # graphs below this (Chameleon-f 890, Squirrel-f 2223) use:
+  val_size_small: 150
+  cal_size_small: 150      #   ... and test = all remaining nodes
+  minority_override:
+    pubmed: [1, 2]         # GraphENS uses 2 minority classes of 3 for PubMed
+
+calibrators:               # defaults; experiments may override
+  A: [none, ts, vs, pcts, dirichlet]
+  B: [none, ts, vs, pcts, dirichlet, prior_ts]
+
+evaluation:
+  null_resamples: 200      # perfect-calibration null for minority cwECE
+
+experiments:
+  E1a:                     # RQ1, RQ2 - controlled synthetic grid
+    dataset: csbm
+    regime: A
+    mode: controlled
+    rho: [1, 3, 10, 30]
+    h: [0.1, 0.3, 0.5, 0.7, 0.9]
+    models: [mlp, gcn, sage, gat]
+    losses: [ce]
+    seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    calibrators: [none, ts, pcts]
+
+  E1a_nll:                 # pilot check 9: same cells, checkpoint chosen by validation NLL
+    dataset: csbm
+    regime: A
+    mode: controlled
+    rho: [1, 10]
+    h: [0.1, 0.9]
+    models: [gcn, gat]
+    losses: [ce]
+    seeds: [0, 1, 2, 3, 4]
+    calibrators: [none, ts, pcts]
+    training: {selection: nll}
+
+  E1b:                     # structure-mediated rarity effect - natural SBM
+    dataset: csbm
+    regime: A
+    mode: natural
+    rho: [1, 3, 10, 30]
+    h: [0.1, 0.3, 0.5, 0.7, 0.9]
+    models: [mlp, gcn]
+    losses: [ce]
+    seeds: [0, 1, 2, 3, 4]
+    calibrators: [none, ts, pcts]
+
+  E3syn:                   # RQ3 on synthetic corner cells (CE runs reused from E1a)
+    dataset: csbm
+    regime: A
+    mode: controlled
+    rho: [10, 30]
+    h: [0.1, 0.9]
+    models: [mlp, gcn, sage, gat]
+    losses: [wce, focal, bs]
+    seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+  E3real:                  # E2 + RQ3 on real graphs, regime A
+    datasets: [cora, computers, amazon_ratings, roman_empire, tolokers]
+    regime: A
+    models: [mlp, gcn, sage, gat]
+    losses: [ce, wce, focal, bs]
+    seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]   # = official split index for benchmark datasets
+
+  E4:                      # RQ4 - regime B, matched vs mismatched calibration set
+    datasets: [cora, citeseer, pubmed, chameleon_filtered, squirrel_filtered]
+    regime: B
+    rho: [5, 10]
+    models: [mlp, gcn, sage, gat]
+    losses: [ce, bs]
+    seeds: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+pilot:
+  seeds: [1000, 1001]      # never reused in E1-E4
+  s_grid: [0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5]
+  target_mlp_bacc: [0.55, 0.65]
+  timing_epochs: 30
+  assumed_epochs_per_run: 250     # replaced by the median observed in E1a's first batch

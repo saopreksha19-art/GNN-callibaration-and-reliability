@@ -1,0 +1,82 @@
+  joint cluster bootstrap: amazon_ratings (B=200) ...
+  joint cluster bootstrap: computers (B=200) ...
+  joint cluster bootstrap: cora (B=200) ...
+  joint cluster bootstrap: roman_empire (B=200) ...
+  joint cluster bootstrap: tolokers (B=200) ...
+
+=== Holm-corrected headline tests (one family, m = 53) ===
+hypothesis                                                test             unit  estimate  ci_low  ci_high      p  p_holm  supports
+        H1  synthetic factorial (GCN, TS, minority rel. cwECE)             cSBM    0.0861  0.0711   0.1010 0.0000  0.0000      True
+        H2  synthetic factorial (GCN, TS, minority rel. cwECE)             cSBM   -0.1412 -0.1633  -0.1198 0.0000  0.0000      True
+        H3  synthetic factorial (GCN, TS, minority rel. cwECE)             cSBM    0.0586  0.0367   0.0798 0.0000  0.0000      True
+        H4                minority over-confident, h=0.1 (GCN)             cSBM    0.4056  0.3962   0.4152 0.0000  0.0000      True
+        H4               majority under-confident, h=0.9 (GCN)             cSBM   -0.0515 -0.0550  -0.0479 0.0000  0.0000      True
+        H4               minority over-confident, h=0.1 (SAGE)             cSBM    0.4900  0.4768   0.5041 0.0000  0.0000      True
+        H4              majority under-confident, h=0.9 (SAGE)             cSBM   -0.0385 -0.0430  -0.0340 0.0000  0.0000      True
+        H5               synthetic rarity slope, GCN minus MLP             cSBM   -0.1020 -0.1254  -0.0801 0.0000  0.0000      True
+        H1                    regression gamma_r (GCN, CE, TS)   Amazon-ratings   -0.2200 -0.2715  -0.1756 0.0000  0.0000      True
+        H2                    regression gamma_h (GCN, CE, TS)   Amazon-ratings    1.4376  1.3964   1.4873 0.0000  0.0000      True
+        H5  regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)   Amazon-ratings    1.8876  1.3164   2.4484 0.0000  0.0000      True
+        H1                    regression gamma_r (GCN, CE, TS) Amazon-Computers    0.0828 -0.0901   0.2795 0.4092  1.0000     False
+        H2                    regression gamma_h (GCN, CE, TS) Amazon-Computers    2.0298  1.9222   2.1480 0.0000  0.0000      True
+        H5  regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS) Amazon-Computers    0.3242  0.1269   0.5233 0.0017  0.0153      True
+        H1                    regression gamma_r (GCN, CE, TS)             Cora   -0.0681 -0.2299   0.0888 0.4302  1.0000     False
+        H2                    regression gamma_h (GCN, CE, TS)             Cora    1.2237  1.0933   1.3866 0.0000  0.0000      True
+        H5  regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)             Cora    0.1761  0.0341   0.3420 0.0282  0.1975     False
+        H1                    regression gamma_r (GCN, CE, TS)     Roman-empire   -0.3053 -0.3265  -0.2870 0.0000  0.0000      True
+        H2                    regression gamma_h (GCN, CE, TS)     Roman-empire    0.2335  0.2018   0.2649 0.0000  0.0000      True
+        H5  regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)     Roman-empire    0.4821  0.4303   0.5308 0.0000  0.0000      True
+        H1                    regression gamma_r (GCN, CE, TS)         Tolokers   -0.6366 -1.4384  -0.0730 0.0799  0.3194     False
+        H2                    regression gamma_h (GCN, CE, TS)         Tolokers    0.5184  0.3364   0.7159 0.0000  0.0000      True
+        H5  regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)         Tolokers    1.0158 -0.0590   2.0004 0.0525  0.3148     False
+        H6                               BS minus CE, regime A   Amazon-ratings    1.5037  1.3872   1.6138 0.0000  0.0000      True
+        H6                               BS minus CE, regime A Amazon-Computers    0.1770  0.1460   0.2069 0.0000  0.0000      True
+        H6                               BS minus CE, regime A             Cora    0.2293  0.1798   0.2838 0.0000  0.0000      True
+        H6                               BS minus CE, regime A     Roman-empire    0.6379  0.5765   0.6999 0.0000  0.0000      True
+        H6                               BS minus CE, regime A         Tolokers    0.4255  0.3148   0.5349 0.0000  0.0000      True
+        H6                               BS minus CE, regime B      Chameleon-f   -0.4992 -0.5378  -0.4591 0.0000  0.0000      True
+        H6                               BS minus CE, regime B         CiteSeer   -0.2129 -0.2601  -0.1690 0.0000  0.0000      True
+        H6                               BS minus CE, regime B             Cora    0.0183 -0.0338   0.0694 0.4890  1.0000     False
+        H6                               BS minus CE, regime B           PubMed   -0.1357 -0.1731  -0.0977 0.0000  0.0000      True
+        H6                               BS minus CE, regime B       Squirrel-f   -0.0745 -0.1202  -0.0284 0.0017  0.0153      True
+        H7                  cwECE TS minus PCTS after BS (GCN)   Amazon-ratings    0.0099  0.0096   0.0101 0.0000  0.0000     False
+        H7                 cwECE TS minus PCTS after WCE (GCN)   Amazon-ratings    0.0128  0.0115   0.0141 0.0000  0.0000      True
+        H7                  cwECE TS minus PCTS after BS (GCN) Amazon-Computers    0.0020  0.0015   0.0025 0.0000  0.0000     False
+        H7                 cwECE TS minus PCTS after WCE (GCN) Amazon-Computers    0.0025  0.0021   0.0030 0.0000  0.0000     False
+        H7                  cwECE TS minus PCTS after BS (GCN)             Cora    0.0009 -0.0000   0.0019 0.0638  0.3188     False
+        H7                 cwECE TS minus PCTS after WCE (GCN)             Cora    0.0009  0.0004   0.0016 0.0013  0.0132     False
+        H7                  cwECE TS minus PCTS after BS (GCN)     Roman-empire    0.0029  0.0028   0.0030 0.0000  0.0000     False
+        H7                 cwECE TS minus PCTS after WCE (GCN)     Roman-empire    0.0034  0.0031   0.0036 0.0000  0.0000     False
+        H7                  cwECE TS minus PCTS after BS (GCN)         Tolokers    0.0994  0.0867   0.1118 0.0000  0.0000      True
+        H7                 cwECE TS minus PCTS after WCE (GCN)         Tolokers    0.1100  0.1007   0.1192 0.0000  0.0000      True
+        H8  test NLL, mismatched minus matched (CE, TS), rho=5      Chameleon-f    0.1924  0.1581   0.2261 0.0000  0.0000      True
+        H8 test NLL, mismatched minus matched (CE, TS), rho=10      Chameleon-f    0.5414  0.4856   0.5930 0.0000  0.0000      True
+        H8  test NLL, mismatched minus matched (CE, TS), rho=5         CiteSeer    0.2102  0.1608   0.2636 0.0000  0.0000      True
+        H8 test NLL, mismatched minus matched (CE, TS), rho=10         CiteSeer    0.8357  0.7558   0.9127 0.0000  0.0000      True
+        H8  test NLL, mismatched minus matched (CE, TS), rho=5             Cora    0.0757  0.0547   0.1039 0.0000  0.0000      True
+        H8 test NLL, mismatched minus matched (CE, TS), rho=10             Cora    0.4882  0.3782   0.6099 0.0000  0.0000      True
+        H8  test NLL, mismatched minus matched (CE, TS), rho=5           PubMed    0.1255  0.1095   0.1429 0.0000  0.0000      True
+        H8 test NLL, mismatched minus matched (CE, TS), rho=10           PubMed    0.4018  0.3283   0.4791 0.0000  0.0000      True
+        H8  test NLL, mismatched minus matched (CE, TS), rho=5       Squirrel-f    0.0451  0.0369   0.0525 0.0000  0.0000      True
+        H8 test NLL, mismatched minus matched (CE, TS), rho=10       Squirrel-f    0.1697  0.1441   0.1951 0.0000  0.0000      True
+
+=== Verdicts by the pre-registered decision rules ===
+Hypothesis                                                    Evidence (Holm-corrected) Supported
+        H1                                                      synthetic 1/1; real 2/5       yes
+        H2                               synthetic 1/1; real 5/5 (expected gamma_h > 0)       yes
+        H3                                       synthetic 1/1 (real: exploratory only)       yes
+        H4                       both corners in the predicted direction for: GCN, SAGE       yes
+        H5                                                      synthetic 1/1; real 3/5       yes
+        H6                                      regime A worse 5/5; regime B better 4/5       yes
+        H7               TS - PCTS >= 1 pp and significant in 3/10 dataset x loss pairs        no
+        H8 mismatched worse in 10/10 dataset x rho cells (+ Kendall tau < 1, see Table)       yes
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_e1a_heatmaps.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_mediation.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_gamma_r_by_loss.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_gamma_h_gnn_vs_mlp.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_h6_regimes.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_h8_protocol.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_tradeoff_decouple.pdf
+  wrote /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5/figures/fig_reliability_tolokers.pdf
+
+Phase 5 outputs in /Users/prekshasao/Documents/GNN-Calibration-Research/results/phase5

@@ -1,0 +1,43 @@
+\begin{table}[htbp]
+\centering
+\caption{CE + Dirichlet + balanced decision minus each alternative (E3-real, paired over 10 splits). Negative $\Delta$ cwECE = better calibrated.}
+\label{tab:decouple}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|r|r|r|r|r|r|}
+\hline
+\textbf{Dataset} & \textbf{Model} & \textbf{Compared with} & \textbf{$\Delta$ min.\ rel.\ cwECE} & \textbf{$\Delta$ Macro-F1} & \textbf{$\Delta$ min.\ recall} \\
+\hline
+Amazon-ratings & GCN & wce + ts + argmax & $-$1.414 & $-$0.005 & $-$0.023 \\
+Amazon-ratings & GCN & bs + ts + argmax & $-$1.651 & $-$0.014 & +0.027 \\
+Amazon-ratings & GCN & ce + ts + argmax & $-$0.140 & $-$0.032 & +0.246 \\
+Amazon-ratings & SAGE & wce + ts + argmax & $-$1.051 & $-$0.008 & +0.000 \\
+Amazon-ratings & SAGE & bs + ts + argmax & $-$1.369 & $-$0.022 & +0.044 \\
+Amazon-ratings & SAGE & ce + ts + argmax & $-$0.093 & $-$0.037 & +0.240 \\
+Amazon-Computers & GCN & wce + ts + argmax & $-$0.083 & $-$0.014 & +0.015 \\
+Amazon-Computers & GCN & bs + ts + argmax & $-$0.133 & $-$0.011 & +0.014 \\
+Amazon-Computers & GCN & ce + ts + argmax & $-$0.010 & $-$0.016 & +0.049 \\
+Amazon-Computers & SAGE & wce + ts + argmax & $-$0.029 & $-$0.019 & +0.021 \\
+Amazon-Computers & SAGE & bs + ts + argmax & $-$0.085 & $-$0.016 & +0.016 \\
+Amazon-Computers & SAGE & ce + ts + argmax & $-$0.006 & $-$0.021 & +0.032 \\
+Cora & GCN & wce + ts + argmax & $-$0.018 & $-$0.001 & $-$0.004 \\
+Cora & GCN & bs + ts + argmax & $-$0.120 & +0.012 & +0.017 \\
+Cora & GCN & ce + ts + argmax & $-$0.005 & $-$0.011 & +0.026 \\
+Cora & SAGE & wce + ts + argmax & $-$0.009 & $-$0.008 & $-$0.009 \\
+Cora & SAGE & bs + ts + argmax & $-$0.066 & $-$0.001 & $-$0.005 \\
+Cora & SAGE & ce + ts + argmax & $-$0.002 & $-$0.017 & +0.014 \\
+Roman-empire & GCN & wce + ts + argmax & $-$0.636 & +0.040 & $-$0.002 \\
+Roman-empire & GCN & bs + ts + argmax & $-$0.674 & +0.035 & +0.020 \\
+Roman-empire & GCN & ce + ts + argmax & $-$0.052 & +0.037 & +0.172 \\
+Roman-empire & SAGE & wce + ts + argmax & $-$0.295 & +0.008 & $-$0.016 \\
+Roman-empire & SAGE & bs + ts + argmax & $-$0.362 & +0.000 & $-$0.004 \\
+Roman-empire & SAGE & ce + ts + argmax & $-$0.022 & $-$0.004 & +0.110 \\
+Tolokers & GCN & wce + ts + argmax & $-$0.829 & $-$0.045 & +0.109 \\
+Tolokers & GCN & bs + ts + argmax & $-$0.832 & $-$0.041 & +0.098 \\
+Tolokers & GCN & ce + ts + argmax & $-$0.392 & +0.020 & +0.367 \\
+Tolokers & SAGE & wce + ts + argmax & $-$0.739 & $-$0.022 & +0.088 \\
+Tolokers & SAGE & bs + ts + argmax & $-$0.747 & $-$0.016 & +0.093 \\
+Tolokers & SAGE & ce + ts + argmax & $-$0.250 & $-$0.004 & +0.425 \\
+\hline
+\end{tabular}
+\end{table}

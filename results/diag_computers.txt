@@ -1,0 +1,16 @@
+computers: N=13381 F=767 C=10 class sizes=[434, 2094, 1412, 522, 4961, 297, 483, 802, 2093, 283]
+nonzeros per node: mean=269.6  row-normalised feature mean (nonzero entries)=0.0075
+two smallest classes (reported as 'small recall'): [9, 5]
+
+norm               wd seed  train_acc  macro_f1  bal_acc  small_rec  best_ep  epochs  logit_sd   time
+-----------------------------------------------------------------------------------------------------
+row             5e-04    0      0.677     0.297    0.336      0.000      644     745      1.01     46s
+row             5e-04    1      0.671     0.303    0.335      0.000      636     737      1.03     46s
+none            5e-04    0      0.929     0.901    0.900      0.938      508     609      3.83     38s
+none            5e-04    1      0.914     0.914    0.924      0.958      451     552      3.79     35s
+zscore_train    5e-04    0      0.950     0.910    0.912      0.944      422     523      4.48     34s
+zscore_train    5e-04    1      0.945     0.928    0.929      0.958      389     490      4.33     32s
+row             0e+00    0      0.927     0.894    0.888      0.916      997    1000      4.48     65s
+row             0e+00    1      0.914     0.904    0.902      0.951      953    1000      4.21     66s
+
+Read: if 'none' or 'zscore_train' reaches macro_f1 >~ 0.75 with train_acc near 1 while 'row' stays low, the E3real Computers rows are a preprocessing artifact and must be rerun.

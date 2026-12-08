@@ -1,0 +1,66 @@
+\begin{table}[htbp]
+\centering
+\caption{Pre-registered hypothesis tests with Holm correction across all headline tests. CIs are 95\% bootstrap intervals; Holm p is the adjusted bootstrap-Wald p-value.}
+\label{tab:tests}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|r|r|r|r|r|r|r|}
+\hline
+\textbf{H} & \textbf{Test} & \textbf{Data} & \textbf{Estimate} & \textbf{CI} & \textbf{Holm p} & \textbf{Supports} \\
+\hline
+H1 & synthetic factorial (GCN, TS, minority rel. cwECE) & cSBM & 0.086 & [0.071, 0.101] & <0.001 & yes \\
+H2 & synthetic factorial (GCN, TS, minority rel. cwECE) & cSBM & $-$0.141 & [-0.163, -0.120] & <0.001 & yes \\
+H3 & synthetic factorial (GCN, TS, minority rel. cwECE) & cSBM & 0.059 & [0.037, 0.080] & <0.001 & yes \\
+H4 & minority over-confident, h=0.1 (GCN) & cSBM & 0.406 & [0.396, 0.415] & <0.001 & yes \\
+H4 & majority under-confident, h=0.9 (GCN) & cSBM & $-$0.052 & [-0.055, -0.048] & <0.001 & yes \\
+H4 & minority over-confident, h=0.1 (SAGE) & cSBM & 0.490 & [0.477, 0.504] & <0.001 & yes \\
+H4 & majority under-confident, h=0.9 (SAGE) & cSBM & $-$0.039 & [-0.043, -0.034] & <0.001 & yes \\
+H5 & synthetic rarity slope, GCN minus MLP & cSBM & $-$0.102 & [-0.125, -0.080] & <0.001 & yes \\
+H1 & regression gamma\_r (GCN, CE, TS) & Amazon-ratings & $-$0.220 & [-0.272, -0.176] & <0.001 & yes \\
+H2 & regression gamma\_h (GCN, CE, TS) & Amazon-ratings & 1.438 & [1.396, 1.487] & <0.001 & yes \\
+H5 & regression gamma\_r\_gcn\_minus\_mlp (GCN-MLP, CE, TS) & Amazon-ratings & 1.888 & [1.316, 2.448] & <0.001 & yes \\
+H1 & regression gamma\_r (GCN, CE, TS) & Amazon-Computers & 0.083 & [-0.090, 0.280] & 1.000 & no \\
+H2 & regression gamma\_h (GCN, CE, TS) & Amazon-Computers & 2.030 & [1.922, 2.148] & <0.001 & yes \\
+H5 & regression gamma\_r\_gcn\_minus\_mlp (GCN-MLP, CE, TS) & Amazon-Computers & 0.324 & [0.127, 0.523] & 0.015 & yes \\
+H1 & regression gamma\_r (GCN, CE, TS) & Cora & $-$0.068 & [-0.230, 0.089] & 1.000 & no \\
+H2 & regression gamma\_h (GCN, CE, TS) & Cora & 1.224 & [1.093, 1.387] & <0.001 & yes \\
+H5 & regression gamma\_r\_gcn\_minus\_mlp (GCN-MLP, CE, TS) & Cora & 0.176 & [0.034, 0.342] & 0.197 & no \\
+H1 & regression gamma\_r (GCN, CE, TS) & Roman-empire & $-$0.305 & [-0.326, -0.287] & <0.001 & yes \\
+H2 & regression gamma\_h (GCN, CE, TS) & Roman-empire & 0.234 & [0.202, 0.265] & <0.001 & yes \\
+H5 & regression gamma\_r\_gcn\_minus\_mlp (GCN-MLP, CE, TS) & Roman-empire & 0.482 & [0.430, 0.531] & <0.001 & yes \\
+H1 & regression gamma\_r (GCN, CE, TS) & Tolokers & $-$0.637 & [-1.438, -0.073] & 0.319 & no \\
+H2 & regression gamma\_h (GCN, CE, TS) & Tolokers & 0.518 & [0.336, 0.716] & <0.001 & yes \\
+H5 & regression gamma\_r\_gcn\_minus\_mlp (GCN-MLP, CE, TS) & Tolokers & 1.016 & [-0.059, 2.000] & 0.315 & no \\
+H6 & BS minus CE, regime A & Amazon-ratings & 1.504 & [1.387, 1.614] & <0.001 & yes \\
+H6 & BS minus CE, regime A & Amazon-Computers & 0.177 & [0.146, 0.207] & <0.001 & yes \\
+H6 & BS minus CE, regime A & Cora & 0.229 & [0.180, 0.284] & <0.001 & yes \\
+H6 & BS minus CE, regime A & Roman-empire & 0.638 & [0.577, 0.700] & <0.001 & yes \\
+H6 & BS minus CE, regime A & Tolokers & 0.426 & [0.315, 0.535] & <0.001 & yes \\
+H6 & BS minus CE, regime B & Chameleon-f & $-$0.499 & [-0.538, -0.459] & <0.001 & yes \\
+H6 & BS minus CE, regime B & CiteSeer & $-$0.213 & [-0.260, -0.169] & <0.001 & yes \\
+H6 & BS minus CE, regime B & Cora & 0.018 & [-0.034, 0.069] & 1.000 & no \\
+H6 & BS minus CE, regime B & PubMed & $-$0.136 & [-0.173, -0.098] & <0.001 & yes \\
+H6 & BS minus CE, regime B & Squirrel-f & $-$0.075 & [-0.120, -0.028] & 0.015 & yes \\
+H7 & cwECE TS minus PCTS after BS (GCN) & Amazon-ratings & 0.010 & [0.010, 0.010] & <0.001 & no \\
+H7 & cwECE TS minus PCTS after WCE (GCN) & Amazon-ratings & 0.013 & [0.012, 0.014] & <0.001 & yes \\
+H7 & cwECE TS minus PCTS after BS (GCN) & Amazon-Computers & 0.002 & [0.001, 0.003] & <0.001 & no \\
+H7 & cwECE TS minus PCTS after WCE (GCN) & Amazon-Computers & 0.003 & [0.002, 0.003] & <0.001 & no \\
+H7 & cwECE TS minus PCTS after BS (GCN) & Cora & 0.001 & [-0.000, 0.002] & 0.319 & no \\
+H7 & cwECE TS minus PCTS after WCE (GCN) & Cora & 0.001 & [0.000, 0.002] & 0.013 & no \\
+H7 & cwECE TS minus PCTS after BS (GCN) & Roman-empire & 0.003 & [0.003, 0.003] & <0.001 & no \\
+H7 & cwECE TS minus PCTS after WCE (GCN) & Roman-empire & 0.003 & [0.003, 0.004] & <0.001 & no \\
+H7 & cwECE TS minus PCTS after BS (GCN) & Tolokers & 0.099 & [0.087, 0.112] & <0.001 & yes \\
+H7 & cwECE TS minus PCTS after WCE (GCN) & Tolokers & 0.110 & [0.101, 0.119] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=5 & Chameleon-f & 0.192 & [0.158, 0.226] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=10 & Chameleon-f & 0.541 & [0.486, 0.593] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=5 & CiteSeer & 0.210 & [0.161, 0.264] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=10 & CiteSeer & 0.836 & [0.756, 0.913] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=5 & Cora & 0.076 & [0.055, 0.104] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=10 & Cora & 0.488 & [0.378, 0.610] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=5 & PubMed & 0.126 & [0.110, 0.143] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=10 & PubMed & 0.402 & [0.328, 0.479] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=5 & Squirrel-f & 0.045 & [0.037, 0.053] & <0.001 & yes \\
+H8 & test NLL, mismatched minus matched (CE, TS), rho=10 & Squirrel-f & 0.170 & [0.144, 0.195] & <0.001 & yes \\
+\hline
+\end{tabular}
+\end{table}

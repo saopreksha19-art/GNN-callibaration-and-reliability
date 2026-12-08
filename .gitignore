@@ -1,0 +1,34 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Raw and processed datasets
+data/*
+!data/.gitkeep
+
+# Individual experiment run outputs
+results/*/runs/
+results/E3real/archive_*/
+
+# Compressed intermediate outputs
+results/phase5_outputs.zip
+
+# Keep aggregate results, CSVs, JSONs, TXT logs,
+# LaTeX tables and other research summaries
+
+# Literature archives and macOS metadata
+literature/*.zip
+literature/__MACOSX/
+
+# Intermediate experiment cache
+results/phase5/cache/
+
+# Backup files
+*.bak

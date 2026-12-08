@@ -1,0 +1,115 @@
+{
+  "started": "2026-11-30T19:55:04",
+  "fake": false,
+  "check2_s": {
+    "scores": {
+      "0.5": 0.335,
+      "0.75": 0.40950000000000003,
+      "1.0": 0.49350000000000005,
+      "1.25": 0.575,
+      "1.5": 0.6495,
+      "2.0": 0.7965,
+      "2.5": 0.8865000000000001
+    },
+    "chosen": 1.25,
+    "pass": true
+  },
+  "check3_homophily": {
+    "max_abs_deviation": 0.04395604395604391,
+    "max_deviation_over_tolerance": 0.7110796125679187,
+    "total_redraws": 0,
+    "max_isolated_nodes": 171,
+    "pass": true
+  },
+  "check4_graph_matters": {
+    "gcn_minus_mlp": {
+      "0.1": -0.18000000000000005,
+      "0.3": -0.08700000000000002,
+      "0.5": 0.08500000000000008,
+      "0.7": 0.263,
+      "0.9": 0.3729999999999999
+    },
+    "gcn_val_bacc": {
+      "0.1": 0.389,
+      "0.3": 0.48200000000000004,
+      "0.5": 0.6540000000000001,
+      "0.7": 0.8320000000000001,
+      "0.9": 0.942
+    },
+    "pass": true
+  },
+  "check5_minority_test_counts": {
+    "counts": [
+      21,
+      21
+    ],
+    "pass": true
+  },
+  "check6_null_band": {
+    "minority_cwECE_observed": 0.007089913743074374,
+    "null_p95": 0.004764669882015673,
+    "pass": true
+  },
+  "check7_minority_predictions": {
+    "count": 1,
+    "pass": false
+  },
+  "check1_budget": {
+    "ms_per_epoch": {
+      "csbm|mlp": 2.68,
+      "csbm|gcn": 6.1,
+      "csbm|sage": 5.94,
+      "csbm|gat": 14.68
+    },
+    "assumed_epochs_per_run": 250,
+    "hours_by_experiment": {
+      "E1a": 0.41,
+      "E1b": 0.06,
+      "E3syn": 0.24,
+      "E3real": 0.0,
+      "E4": 0.0
+    },
+    "total_hours": 0.71,
+    "not_timed": [
+      "amazon_ratings|gat",
+      "amazon_ratings|gcn",
+      "amazon_ratings|mlp",
+      "amazon_ratings|sage",
+      "chameleon_filtered|gat",
+      "chameleon_filtered|gcn",
+      "chameleon_filtered|mlp",
+      "chameleon_filtered|sage",
+      "citeseer|gat",
+      "citeseer|gcn",
+      "citeseer|mlp",
+      "citeseer|sage",
+      "computers|gat",
+      "computers|gcn",
+      "computers|mlp",
+      "computers|sage",
+      "cora|gat",
+      "cora|gcn",
+      "cora|mlp",
+      "cora|sage",
+      "pubmed|gat",
+      "pubmed|gcn",
+      "pubmed|mlp",
+      "pubmed|sage",
+      "roman_empire|gat",
+      "roman_empire|gcn",
+      "roman_empire|mlp",
+      "roman_empire|sage",
+      "squirrel_filtered|gat",
+      "squirrel_filtered|gcn",
+      "squirrel_filtered|mlp",
+      "squirrel_filtered|sage",
+      "tolokers|gat",
+      "tolokers|gcn",
+      "tolokers|mlp",
+      "tolokers|sage"
+    ],
+    "pass": false
+  },
+  "minutes": 0.3,
+  "all_automated_checks_pass": false
+}

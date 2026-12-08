@@ -1,0 +1,102 @@
+{
+  "started": "2026-11-30T15:46:10",
+  "fake": false,
+  "check2_s": {
+    "scores": {
+      "0.5": 0.335,
+      "0.75": 0.40950000000000003,
+      "1.0": 0.49350000000000005,
+      "1.25": 0.575,
+      "1.5": 0.6495,
+      "2.0": 0.7965,
+      "2.5": 0.8865000000000001
+    },
+    "chosen": 1.25,
+    "pass": true
+  },
+  "check3_homophily": {
+    "max_abs_deviation": 0.02685185185185185,
+    "total_redraws": 0,
+    "pass": true
+  },
+  "check4_graph_matters": {
+    "gcn_minus_mlp": {
+      "0.1": -0.14400000000000007,
+      "0.9": 0.43099999999999994
+    },
+    "pass": true
+  },
+  "check5_minority_test_counts": {
+    "counts": [
+      21,
+      21
+    ],
+    "pass": true
+  },
+  "check6_null_band": {
+    "minority_cwECE_observed": 0.01040979931087347,
+    "null_p95": 0.005239354737283562,
+    "pass": true
+  },
+  "check7_minority_predictions": {
+    "count": 18,
+    "pass": true
+  },
+  "check1_budget": {
+    "ms_per_epoch": {
+      "csbm|mlp": 2.74,
+      "csbm|gcn": 9.35,
+      "csbm|sage": 9.06,
+      "csbm|gat": 23.97,
+      "amazon_ratings|mlp": 21.7,
+      "amazon_ratings|gcn": 36.88,
+      "amazon_ratings|sage": 65.35,
+      "amazon_ratings|gat": 68.66,
+      "chameleon_filtered|mlp": 5.57,
+      "chameleon_filtered|gcn": 7.6,
+      "chameleon_filtered|sage": 21.7,
+      "chameleon_filtered|gat": 11.63,
+      "citeseer|mlp": 26.05,
+      "citeseer|gcn": 27.54,
+      "citeseer|sage": 46.84,
+      "citeseer|gat": 32.33,
+      "computers|mlp": 24.55,
+      "computers|gcn": 62.27,
+      "computers|sage": 206.79,
+      "computers|gat": 134.82,
+      "cora|mlp": 9.95,
+      "cora|gcn": 11.24,
+      "cora|sage": 19.27,
+      "cora|gat": 14.91,
+      "pubmed|mlp": 25.03,
+      "pubmed|gcn": 32.83,
+      "pubmed|sage": 57.46,
+      "pubmed|gat": 52.41,
+      "roman_empire|mlp": 20.29,
+      "roman_empire|gcn": 27.29,
+      "roman_empire|sage": 35.26,
+      "roman_empire|gat": 44.88,
+      "squirrel_filtered|mlp": 11.58,
+      "squirrel_filtered|gcn": 18.78,
+      "squirrel_filtered|sage": 83.63,
+      "squirrel_filtered|gat": 34.14,
+      "tolokers|mlp": 3.21,
+      "tolokers|gcn": 74.98,
+      "tolokers|sage": 65.09,
+      "tolokers|gat": 213.54
+    },
+    "assumed_epochs_per_run": 250,
+    "hours_by_experiment": {
+      "E1a": 0.63,
+      "E1b": 0.08,
+      "E3syn": 0.38,
+      "E3real": 3.22,
+      "E4": 1.53
+    },
+    "total_hours": 5.84,
+    "not_timed": [],
+    "pass": true
+  },
+  "minutes": 2.3,
+  "all_automated_checks_pass": true
+}

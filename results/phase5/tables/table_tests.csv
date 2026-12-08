@@ -1,0 +1,54 @@
+H,Test,Data,Estimate,CI,Holm p,Supports
+H1,"synthetic factorial (GCN, TS, minority rel. cwECE)",cSBM,0.08611363707191824,"[0.071, 0.101]",<0.001,yes
+H2,"synthetic factorial (GCN, TS, minority rel. cwECE)",cSBM,-0.14118050770336024,"[-0.163, -0.120]",<0.001,yes
+H3,"synthetic factorial (GCN, TS, minority rel. cwECE)",cSBM,0.05862303423467363,"[0.037, 0.080]",<0.001,yes
+H4,"minority over-confident, h=0.1 (GCN)",cSBM,0.40558732618125004,"[0.396, 0.415]",<0.001,yes
+H4,"majority under-confident, h=0.9 (GCN)",cSBM,-0.05150624921744136,"[-0.055, -0.048]",<0.001,yes
+H4,"minority over-confident, h=0.1 (SAGE)",cSBM,0.4899596793442845,"[0.477, 0.504]",<0.001,yes
+H4,"majority under-confident, h=0.9 (SAGE)",cSBM,-0.0385019345769204,"[-0.043, -0.034]",<0.001,yes
+H5,"synthetic rarity slope, GCN minus MLP",cSBM,-0.10197731819090737,"[-0.125, -0.080]",<0.001,yes
+H1,"regression gamma_r (GCN, CE, TS)",Amazon-ratings,-0.22001976487595365,"[-0.272, -0.176]",<0.001,yes
+H2,"regression gamma_h (GCN, CE, TS)",Amazon-ratings,1.4376406128572745,"[1.396, 1.487]",<0.001,yes
+H5,"regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)",Amazon-ratings,1.887630553297645,"[1.316, 2.448]",<0.001,yes
+H1,"regression gamma_r (GCN, CE, TS)",Amazon-Computers,0.0827647290938343,"[-0.090, 0.280]",1.000,no
+H2,"regression gamma_h (GCN, CE, TS)",Amazon-Computers,2.0297623856953813,"[1.922, 2.148]",<0.001,yes
+H5,"regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)",Amazon-Computers,0.3241981563289344,"[0.127, 0.523]",0.015,yes
+H1,"regression gamma_r (GCN, CE, TS)",Cora,-0.06806057730223718,"[-0.230, 0.089]",1.000,no
+H2,"regression gamma_h (GCN, CE, TS)",Cora,1.2236966632869817,"[1.093, 1.387]",<0.001,yes
+H5,"regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)",Cora,0.17607022557065,"[0.034, 0.342]",0.197,no
+H1,"regression gamma_r (GCN, CE, TS)",Roman-empire,-0.30533191338973653,"[-0.326, -0.287]",<0.001,yes
+H2,"regression gamma_h (GCN, CE, TS)",Roman-empire,0.23350869108639571,"[0.202, 0.265]",<0.001,yes
+H5,"regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)",Roman-empire,0.4820925409486301,"[0.430, 0.531]",<0.001,yes
+H1,"regression gamma_r (GCN, CE, TS)",Tolokers,-0.6365537099913572,"[-1.438, -0.073]",0.319,no
+H2,"regression gamma_h (GCN, CE, TS)",Tolokers,0.5183896846387523,"[0.336, 0.716]",<0.001,yes
+H5,"regression gamma_r_gcn_minus_mlp (GCN-MLP, CE, TS)",Tolokers,1.0158068355118293,"[-0.059, 2.000]",0.315,no
+H6,"BS minus CE, regime A",Amazon-ratings,1.5037403861052112,"[1.387, 1.614]",<0.001,yes
+H6,"BS minus CE, regime A",Amazon-Computers,0.17695966115871134,"[0.146, 0.207]",<0.001,yes
+H6,"BS minus CE, regime A",Cora,0.22933078523782732,"[0.180, 0.284]",<0.001,yes
+H6,"BS minus CE, regime A",Roman-empire,0.6378572508100239,"[0.577, 0.700]",<0.001,yes
+H6,"BS minus CE, regime A",Tolokers,0.4255431934429147,"[0.315, 0.535]",<0.001,yes
+H6,"BS minus CE, regime B",Chameleon-f,-0.49922116109636006,"[-0.538, -0.459]",<0.001,yes
+H6,"BS minus CE, regime B",CiteSeer,-0.21294224345800447,"[-0.260, -0.169]",<0.001,yes
+H6,"BS minus CE, regime B",Cora,0.018287983035412465,"[-0.034, 0.069]",1.000,no
+H6,"BS minus CE, regime B",PubMed,-0.13568389386878588,"[-0.173, -0.098]",<0.001,yes
+H6,"BS minus CE, regime B",Squirrel-f,-0.07453380649688199,"[-0.120, -0.028]",0.015,yes
+H7,cwECE TS minus PCTS after BS (GCN),Amazon-ratings,0.009854018161128932,"[0.010, 0.010]",<0.001,no
+H7,cwECE TS minus PCTS after WCE (GCN),Amazon-ratings,0.012771316442809252,"[0.012, 0.014]",<0.001,yes
+H7,cwECE TS minus PCTS after BS (GCN),Amazon-Computers,0.002026487198331494,"[0.001, 0.003]",<0.001,no
+H7,cwECE TS minus PCTS after WCE (GCN),Amazon-Computers,0.0025401281019622585,"[0.002, 0.003]",<0.001,no
+H7,cwECE TS minus PCTS after BS (GCN),Cora,0.0008771500673924592,"[-0.000, 0.002]",0.319,no
+H7,cwECE TS minus PCTS after WCE (GCN),Cora,0.0009392121350499154,"[0.000, 0.002]",0.013,no
+H7,cwECE TS minus PCTS after BS (GCN),Roman-empire,0.002882132734640737,"[0.003, 0.003]",<0.001,no
+H7,cwECE TS minus PCTS after WCE (GCN),Roman-empire,0.00336415799084709,"[0.003, 0.004]",<0.001,no
+H7,cwECE TS minus PCTS after BS (GCN),Tolokers,0.09944004145807799,"[0.087, 0.112]",<0.001,yes
+H7,cwECE TS minus PCTS after WCE (GCN),Tolokers,0.11001333083424658,"[0.101, 0.119]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=5",Chameleon-f,0.19239595100392737,"[0.158, 0.226]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=10",Chameleon-f,0.5414289266985366,"[0.486, 0.593]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=5",CiteSeer,0.21023987059556185,"[0.161, 0.264]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=10",CiteSeer,0.8356765381030776,"[0.756, 0.913]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=5",Cora,0.07572643755086542,"[0.055, 0.104]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=10",Cora,0.48817579379154674,"[0.378, 0.610]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=5",PubMed,0.1255122938548318,"[0.110, 0.143]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=10",PubMed,0.40183163377140085,"[0.328, 0.479]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=5",Squirrel-f,0.04506708089762625,"[0.037, 0.053]",<0.001,yes
+H8,"test NLL, mismatched minus matched (CE, TS), rho=10",Squirrel-f,0.1696706782435899,"[0.144, 0.195]",<0.001,yes

@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\caption{Minority relative cwECE (median over 10 splits) of the graph-aware calibrator against TS, PCTS and Dirichlet (E3-real, GCN).}
+\label{tab:graphaware}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{|r|r|r|r|r|r|}
+\hline
+\textbf{Dataset} & \textbf{Loss} & \textbf{Graph-aware} & \textbf{Dirichlet} & \textbf{PCTS} & \textbf{TS} \\
+\hline
+Amazon-ratings & BS & 1.448 & 0.132 & 1.480 & 1.753 \\
+Amazon-ratings & CE & 0.237 & 0.125 & 0.254 & 0.267 \\
+Amazon-ratings & FOCAL & 0.233 & 0.142 & 0.225 & 0.221 \\
+Amazon-ratings & WCE & 1.105 & 0.118 & 1.133 & 1.536 \\
+Amazon-Computers & BS & 0.245 & 0.121 & 0.224 & 0.250 \\
+Amazon-Computers & CE & 0.132 & 0.120 & 0.130 & 0.129 \\
+Amazon-Computers & FOCAL & 0.153 & 0.121 & 0.131 & 0.132 \\
+Amazon-Computers & WCE & 0.203 & 0.119 & 0.184 & 0.201 \\
+Cora & BS & 0.309 & 0.212 & 0.307 & 0.303 \\
+Cora & CE & 0.203 & 0.203 & 0.190 & 0.209 \\
+Cora & FOCAL & 0.210 & 0.193 & 0.187 & 0.207 \\
+Cora & WCE & 0.222 & 0.214 & 0.197 & 0.204 \\
+Roman-empire & BS & 0.788 & 0.202 & 0.741 & 0.872 \\
+Roman-empire & CE & 0.249 & 0.195 & 0.241 & 0.250 \\
+Roman-empire & FOCAL & 0.258 & 0.204 & 0.266 & 0.275 \\
+Roman-empire & WCE & 0.746 & 0.205 & 0.685 & 0.835 \\
+Tolokers & BS & 0.678 & 0.150 & 0.564 & 0.984 \\
+Tolokers & CE & 0.216 & 0.152 & 0.240 & 0.229 \\
+Tolokers & FOCAL & 0.517 & 0.146 & 0.466 & 0.481 \\
+Tolokers & WCE & 0.628 & 0.154 & 0.507 & 1.021 \\
+\hline
+\end{tabular}
+\end{table}

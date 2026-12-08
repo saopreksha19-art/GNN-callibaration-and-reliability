@@ -1,0 +1,9 @@
+Hypothesis,Evidence (Holm-corrected),Supported
+H1,synthetic 1/1; real 2/5,yes
+H2,synthetic 1/1; real 5/5 (expected gamma_h > 0),yes
+H3,synthetic 1/1 (real: exploratory only),yes
+H4,"both corners in the predicted direction for: GCN, SAGE",yes
+H5,synthetic 1/1; real 3/5,yes
+H6,regime A worse 5/5; regime B better 4/5,yes
+H7,TS - PCTS >= 1 pp and significant in 3/10 dataset x loss pairs,no
+H8,"mismatched worse in 10/10 dataset x rho cells (+ Kendall tau < 1, see Table)",yes

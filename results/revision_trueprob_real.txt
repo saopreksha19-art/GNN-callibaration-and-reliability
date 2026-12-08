@@ -1,0 +1,37 @@
+
+##### stage trueprob_real #####
+
+=== C6_true_class_probability_real ===
+         dataset loss calibrator  n_minority_nodes  top_conf  accuracy  gap_top_label  p_true_class  true_class_prevalence  share_pred_majority  minority_predicted_any
+Amazon-Computers   bs  dirichlet             708.0  0.915631  0.915678      -0.000047      0.871115               0.035245             0.077401                     1.0
+Amazon-Computers   bs         ts             708.0  0.941100  0.939689       0.001411      0.912544               0.035245             0.052260                     1.0
+Amazon-Computers   ce  dirichlet             708.0  0.916644  0.911299       0.005345      0.869011               0.035245             0.082345                     1.0
+Amazon-Computers   ce         ts             708.0  0.909272  0.906073       0.003199      0.862922               0.035245             0.087853                     1.0
+Amazon-Computers  wce  dirichlet             708.0  0.914399  0.918644      -0.004245      0.870601               0.035245             0.074294                     1.0
+Amazon-Computers  wce         ts             708.0  0.941049  0.939266       0.001783      0.911007               0.035245             0.053107                     1.0
+  Amazon-ratings   bs  dirichlet             811.0  0.414541  0.077557       0.336984      0.139762               0.066226             0.892726                     1.0
+  Amazon-ratings   bs         ts             811.0  0.412383  0.353389       0.058994      0.273189               0.066226             0.448216                     1.0
+  Amazon-ratings   ce  dirichlet             811.0  0.407202  0.085446       0.321756      0.141195               0.066226             0.886440                     1.0
+  Amazon-ratings   ce         ts             811.0  0.418034  0.154869       0.263164      0.169532               0.066226             0.790998                     1.0
+  Amazon-ratings  wce  dirichlet             811.0  0.400398  0.081874       0.318524      0.141785               0.066226             0.888162                     1.0
+  Amazon-ratings  wce         ts             811.0  0.421834  0.400866       0.020968      0.281598               0.066226             0.394201                     1.0
+            Cora   bs  dirichlet             262.0  0.826597  0.815649       0.010948      0.736880               0.096465             0.083969                     1.0
+            Cora   bs         ts             262.0  0.808927  0.828626      -0.019699      0.731984               0.096465             0.059924                     1.0
+            Cora   ce  dirichlet             262.0  0.840541  0.833206       0.007335      0.755497               0.096465             0.074809                     1.0
+            Cora   ce         ts             262.0  0.810941  0.824809      -0.013868      0.729616               0.096465             0.088931                     1.0
+            Cora  wce  dirichlet             262.0  0.839590  0.832061       0.007529      0.754324               0.096465             0.075191                     1.0
+            Cora  wce         ts             262.0  0.850781  0.848473       0.002308      0.776628               0.096465             0.050382                     1.0
+    Roman-empire   bs  dirichlet            1954.8  0.509090  0.414978       0.094111      0.323030               0.028750             0.404084                     1.0
+    Roman-empire   bs         ts            1954.8  0.494297  0.485319       0.008978      0.357918               0.028750             0.199714                     1.0
+    Roman-empire   ce  dirichlet            1954.8  0.509858  0.414007       0.095851      0.322025               0.028750             0.415593                     1.0
+    Roman-empire   ce         ts            1954.8  0.478985  0.379374       0.099611      0.291284               0.028750             0.451811                     1.0
+    Roman-empire  wce  dirichlet            1954.8  0.503713  0.421783       0.081930      0.324209               0.028750             0.402037                     1.0
+    Roman-empire  wce         ts            1954.8  0.494764  0.501025      -0.006261      0.362513               0.028750             0.188255                     1.0
+        Tolokers   bs  dirichlet             642.0  0.699164  0.157477       0.541688      0.328180               0.218367             0.842523                     1.0
+        Tolokers   bs         ts             642.0  0.651991  0.648598       0.003393      0.586894               0.218367             0.351402                     1.0
+        Tolokers   ce  dirichlet             642.0  0.719626  0.104829       0.614797      0.295707               0.218367             0.895171                     0.9
+        Tolokers   ce         ts             642.0  0.672109  0.379907       0.292203      0.404937               0.218367             0.620093                     1.0
+        Tolokers  wce  dirichlet             642.0  0.694596  0.166978       0.527618      0.330482               0.218367             0.833022                     1.0
+        Tolokers  wce         ts             642.0  0.657099  0.638162       0.018937      0.589624               0.218367             0.361838                     1.0
+
+Outputs in /Users/prekshasao/Documents/GNN-Calibration-Research/results/revision
